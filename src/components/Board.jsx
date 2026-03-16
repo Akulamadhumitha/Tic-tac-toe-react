@@ -9,7 +9,7 @@ const Board = ({board,onClick}) => {
           <div className="board">
             {board.map((ele,idx)=>{
                 
-                return <Box  value={ele} onClick={()=>onClick(idx)}   />
+                return <Box  value={ele} onClick={()=> ele===null && onClick(idx)}   />
             })
             }
           
